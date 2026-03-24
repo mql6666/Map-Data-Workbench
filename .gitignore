@@ -1,0 +1,19 @@
+# Default: ignore everything in the repository root.
+*
+
+# Keep source code and tests.
+!src/
+!src/**
+!tests/
+!tests/**
+
+# Keep uv/Python project metadata.
+!pyproject.toml
+!uv.lock
+!.python-version
+
+# Keep package readme referenced by pyproject metadata.
+!README.md
+
+# Keep the ignore rules themselves.
+!.gitignore
